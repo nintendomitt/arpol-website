@@ -1,0 +1,2095 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arpol Su Depoları | Polietilen Su Deposu Üreticisi - İzmir</title>
+    <meta name="description" content="Arpol Su Depoları - 1989'dan beri polietilen su deposu üretimi. Dikey, yatay, modüler su depoları. 100 lt - 20.000 lt kapasite. İzmir.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0066CC;
+            --primary-dark: #004C99;
+            --primary-light: #E8F2FF;
+            --accent: #00B4D8;
+            --accent-light: #E0F7FA;
+            --dark: #0A1628;
+            --dark-light: #1A2942;
+            --gray-900: #111827;
+            --gray-700: #374151;
+            --gray-500: #6B7280;
+            --gray-300: #D1D5DB;
+            --gray-100: #F3F4F6;
+            --gray-50: #F9FAFB;
+            --white: #FFFFFF;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --radius: 12px;
+            --radius-lg: 20px;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 40px rgba(0,0,0,0.1);
+            --shadow-xl: 0 20px 60px rgba(0,0,0,0.12);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--gray-700);
+            line-height: 1.7;
+            background: var(--white);
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--dark);
+            line-height: 1.2;
+        }
+        img { max-width: 100%; height: auto; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .section { padding: 100px 0; }
+        .section-label {
+            display: inline-flex; align-items: center; gap: 8px;
+            font-size: 13px; font-weight: 600; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--primary);
+            margin-bottom: 16px;
+        }
+        .section-label::before {
+            content: ''; width: 32px; height: 2px;
+            background: var(--primary); border-radius: 2px;
+        }
+        .section-title {
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 800; margin-bottom: 16px;
+        }
+        .section-desc {
+            font-size: 17px; color: var(--gray-500);
+            max-width: 560px; line-height: 1.8;
+        }
+        .btn {
+            display: inline-flex; align-items: center; gap: 10px;
+            padding: 14px 32px; border-radius: 50px;
+            font-weight: 600; font-size: 15px;
+            cursor: pointer; border: none;
+            transition: var(--transition); font-family: inherit;
+        }
+        .btn-primary {
+            background: var(--primary); color: var(--white);
+            box-shadow: 0 4px 15px rgba(0,102,204,0.3);
+        }
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            box-shadow: 0 6px 25px rgba(0,102,204,0.4);
+            transform: translateY(-2px);
+        }
+        .btn-outline {
+            background: transparent; color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+        .btn-outline:hover {
+            background: var(--primary); color: var(--white);
+            transform: translateY(-2px);
+        }
+        .btn-white {
+            background: var(--white); color: var(--primary);
+            box-shadow: var(--shadow-md);
+        }
+        .btn-white:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* ========== NAVBAR ========== */
+        .navbar {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+        .navbar.scrolled {
+            box-shadow: var(--shadow-md);
+        }
+        .navbar .container {
+            display: flex; align-items: center;
+            justify-content: space-between;
+            height: 76px;
+        }
+        .logo {
+            display: flex; align-items: center; gap: 12px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800; font-size: 24px; color: var(--primary);
+        }
+        .logo-icon {
+            width: 42px; height: 42px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 12px; display: flex;
+            align-items: center; justify-content: center;
+            color: white; font-size: 18px;
+        }
+        .logo img {
+            height: 44px; width: auto;
+        }
+        .nav-links {
+            display: flex; align-items: center; gap: 4px;
+            list-style: none;
+        }
+        .nav-links a {
+            padding: 8px 16px; border-radius: 8px;
+            font-size: 14px; font-weight: 500;
+            color: var(--gray-700);
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary);
+            background: var(--primary-light);
+        }
+        .nav-links .dropdown { position: relative; }
+        .nav-links .dropdown-menu {
+            position: absolute; top: 100%; left: 0;
+            background: var(--white); border-radius: var(--radius);
+            box-shadow: var(--shadow-lg); padding: 8px;
+            min-width: 220px; opacity: 0;
+            visibility: hidden; transform: translateY(10px);
+            transition: var(--transition);
+        }
+        .nav-links .dropdown:hover .dropdown-menu {
+            opacity: 1; visibility: visible;
+            transform: translateY(0);
+        }
+        .nav-links .dropdown-menu a {
+            display: block; padding: 10px 16px;
+            border-radius: 8px; font-size: 14px;
+        }
+        .nav-cta { display: flex; align-items: center; gap: 12px; }
+        .nav-phone {
+            display: flex; align-items: center; gap: 8px;
+            font-weight: 600; color: var(--dark);
+            font-size: 14px;
+        }
+        .nav-phone i { color: var(--primary); }
+        .mobile-toggle {
+            display: none; background: none; border: none;
+            font-size: 24px; color: var(--dark); cursor: pointer;
+        }
+        .mobile-menu {
+            display: none; position: fixed;
+            top: 76px; left: 0; right: 0; bottom: 0;
+            background: var(--white); z-index: 999;
+            padding: 24px; overflow-y: auto;
+        }
+        .mobile-menu.active { display: block; }
+        .mobile-menu a {
+            display: block; padding: 14px 0;
+            font-size: 16px; font-weight: 500;
+            border-bottom: 1px solid var(--gray-100);
+            color: var(--gray-700);
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            padding: 140px 0 100px;
+            background: linear-gradient(165deg, var(--white) 0%, var(--primary-light) 50%, var(--accent-light) 100%);
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: ''; position: absolute;
+            top: -200px; right: -200px;
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(0,102,204,0.06) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .hero::after {
+            content: ''; position: absolute;
+            bottom: -100px; left: -100px;
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(0,180,216,0.05) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .hero .container {
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 60px; align-items: center;
+            position: relative; z-index: 1;
+        }
+        .hero-badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: var(--white); padding: 8px 18px;
+            border-radius: 50px; font-size: 13px;
+            font-weight: 600; color: var(--primary);
+            box-shadow: var(--shadow-sm); margin-bottom: 24px;
+        }
+        .hero-badge i { font-size: 14px; }
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 56px);
+            font-weight: 900; line-height: 1.1;
+            margin-bottom: 24px;
+        }
+        .hero h1 span {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero p {
+            font-size: 18px; color: var(--gray-500);
+            line-height: 1.8; margin-bottom: 36px;
+            max-width: 480px;
+        }
+        .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+        .hero-stats {
+            display: flex; gap: 40px; margin-top: 48px;
+            padding-top: 32px;
+            border-top: 1px solid rgba(0,0,0,0.08);
+        }
+        .hero-stat h3 {
+            font-size: 32px; font-weight: 800;
+            color: var(--primary);
+        }
+        .hero-stat p {
+            font-size: 13px; font-weight: 500;
+            color: var(--gray-500); margin-bottom: 0;
+        }
+        .hero-visual {
+            position: relative; display: flex;
+            align-items: center; justify-content: center;
+        }
+        .hero-image-box {
+            width: 100%; aspect-ratio: 1;
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--accent-light) 100%);
+            border-radius: 30px; display: flex;
+            align-items: center; justify-content: center;
+            position: relative; overflow: hidden;
+        }
+        .hero-tank-icon {
+            font-size: 200px; color: var(--primary);
+            opacity: 0.15;
+        }
+        .hero-floating-card {
+            position: absolute; background: var(--white);
+            padding: 16px 20px; border-radius: var(--radius);
+            box-shadow: var(--shadow-lg); display: flex;
+            align-items: center; gap: 12px;
+            animation: float 3s ease-in-out infinite;
+        }
+        .hero-floating-card:nth-child(2) {
+            top: 20%; right: -20px;
+            animation-delay: 0.5s;
+        }
+        .hero-floating-card:nth-child(3) {
+            bottom: 20%; left: -20px;
+            animation-delay: 1s;
+        }
+        .hero-floating-card i {
+            width: 40px; height: 40px;
+            background: var(--primary-light);
+            border-radius: 10px; display: flex;
+            align-items: center; justify-content: center;
+            color: var(--primary); font-size: 16px;
+        }
+        .hero-floating-card span {
+            font-size: 13px; font-weight: 600;
+            color: var(--dark);
+        }
+        .hero-floating-card small {
+            display: block; font-size: 11px;
+            color: var(--gray-500); font-weight: 400;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* ========== FEATURES ========== */
+        .features { background: var(--white); }
+        .features-grid {
+            display: grid; grid-template-columns: repeat(4, 1fr);
+            gap: 24px; margin-top: 48px;
+        }
+        .feature-card {
+            padding: 36px 28px; border-radius: var(--radius-lg);
+            background: var(--gray-50);
+            border: 1px solid transparent;
+            transition: var(--transition);
+        }
+        .feature-card:hover {
+            background: var(--white);
+            border-color: rgba(0,102,204,0.1);
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        .feature-icon {
+            width: 56px; height: 56px;
+            background: var(--primary-light);
+            border-radius: 14px; display: flex;
+            align-items: center; justify-content: center;
+            color: var(--primary); font-size: 22px;
+            margin-bottom: 20px;
+            transition: var(--transition);
+        }
+        .feature-card:hover .feature-icon {
+            background: var(--primary);
+            color: var(--white);
+        }
+        .feature-card h4 {
+            font-size: 17px; font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .feature-card p {
+            font-size: 14px; color: var(--gray-500);
+            line-height: 1.7;
+        }
+
+        /* ========== PRODUCTS ========== */
+        .products { background: var(--gray-50); }
+        .products-header {
+            margin-bottom: 48px;
+        }
+        /* Category Cards Grid */
+        .category-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 24px; margin-bottom: 0;
+        }
+        .category-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden; cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            position: relative;
+        }
+        .category-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        .category-card.active {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(0,102,204,0.1);
+        }
+        .category-card-img {
+            height: 200px; overflow: hidden;
+            position: relative;
+        }
+        .category-card-img img {
+            width: 100%; height: 100%;
+            object-fit: cover; transition: var(--transition);
+        }
+        .category-card:hover .category-card-img img {
+            transform: scale(1.05);
+        }
+        .category-card-overlay {
+            position: absolute; bottom: 0; left: 0; right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            padding: 20px 20px 16px; color: white;
+        }
+        .category-card-overlay h4 {
+            font-size: 16px; font-weight: 700;
+            color: white; margin-bottom: 2px;
+        }
+        .category-card-overlay span {
+            font-size: 12px; opacity: 0.8;
+        }
+        .category-arrow {
+            position: absolute; top: 12px; right: 12px;
+            width: 32px; height: 32px;
+            background: rgba(255,255,255,0.9);
+            border-radius: 50%; display: flex;
+            align-items: center; justify-content: center;
+            color: var(--primary); font-size: 12px;
+            transition: var(--transition);
+        }
+        .category-card.active .category-arrow {
+            background: var(--primary); color: white;
+            transform: rotate(180deg);
+        }
+        /* Category Detail Panel */
+        .category-detail {
+            max-height: 0; overflow: hidden;
+            transition: max-height 0.5s ease, margin 0.3s ease, opacity 0.3s ease;
+            opacity: 0; margin-top: 0;
+        }
+        .category-detail.open {
+            max-height: 3000px; opacity: 1;
+            margin-top: 32px;
+        }
+        .category-detail-inner {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            border: 1px solid rgba(0,0,0,0.06);
+            box-shadow: var(--shadow-md);
+        }
+        .category-detail-header {
+            display: flex; align-items: center;
+            gap: 20px; margin-bottom: 28px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--gray-100);
+        }
+        .category-detail-header img {
+            width: 80px; height: 80px;
+            object-fit: cover; border-radius: 16px;
+        }
+        .category-detail-header h3 {
+            font-size: 24px; font-weight: 800;
+        }
+        .category-detail-header p {
+            font-size: 14px; color: var(--gray-500);
+            margin-top: 4px;
+        }
+        .category-detail-content {
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 40px; margin-bottom: 32px;
+        }
+        .category-features-list {
+            list-style: none; padding: 0;
+        }
+        .category-features-list li {
+            display: flex; align-items: flex-start;
+            gap: 10px; padding: 8px 0;
+            font-size: 14px; color: var(--gray-700);
+            border-bottom: 1px solid var(--gray-100);
+        }
+        .category-features-list li:last-child { border-bottom: none; }
+        .category-features-list li i {
+            color: var(--success); margin-top: 3px;
+            font-size: 12px; min-width: 16px;
+        }
+        .category-desc {
+            font-size: 15px; color: var(--gray-500);
+            line-height: 1.8;
+        }
+        /* Product Items Grid */
+        .product-items-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 16px;
+        }
+        .product-item {
+            background: var(--gray-50);
+            border-radius: var(--radius);
+            overflow: hidden; text-align: center;
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+        .product-item:hover {
+            border-color: var(--primary);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-3px);
+        }
+        .product-item img {
+            width: 100%; height: 140px;
+            object-fit: contain; padding: 12px;
+            background: white;
+        }
+        .product-item span {
+            display: block; padding: 10px 8px;
+            font-size: 12px; font-weight: 600;
+            color: var(--dark);
+        }
+        .category-cta {
+            margin-top: 28px; padding-top: 24px;
+            border-top: 1px solid var(--gray-100);
+            display: flex; align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap; gap: 16px;
+        }
+        .category-cta p {
+            font-size: 14px; color: var(--gray-500);
+        }
+        @media (max-width: 1024px) {
+            .category-grid { grid-template-columns: repeat(2, 1fr); }
+            .category-detail-content { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 768px) {
+            .category-grid { grid-template-columns: 1fr; }
+            .category-detail-inner { padding: 24px; }
+            .product-items-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+        }
+
+        /* ========== ABOUT ========== */
+        .about .container {
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 80px; align-items: center;
+        }
+        .about-image {
+            position: relative;
+        }
+        .about-image-main {
+            width: 100%; aspect-ratio: 4/3;
+            background: linear-gradient(135deg, var(--primary-light), var(--accent-light));
+            border-radius: var(--radius-lg);
+            display: flex; align-items: center;
+            justify-content: center;
+        }
+        .about-image-main i {
+            font-size: 120px; color: var(--primary); opacity: 0.15;
+        }
+        .about-exp-badge {
+            position: absolute; bottom: -20px; right: -20px;
+            background: var(--primary); color: var(--white);
+            padding: 24px; border-radius: var(--radius-lg);
+            text-align: center; box-shadow: var(--shadow-lg);
+        }
+        .about-exp-badge h3 {
+            font-size: 36px; font-weight: 800; color: var(--white);
+        }
+        .about-exp-badge p {
+            font-size: 13px; font-weight: 500;
+            opacity: 0.9;
+        }
+        .about-content .section-desc { margin-bottom: 32px; }
+        .about-features {
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 20px; margin-bottom: 36px;
+        }
+        .about-feature {
+            display: flex; align-items: flex-start; gap: 12px;
+        }
+        .about-feature i {
+            width: 28px; height: 28px; min-width: 28px;
+            background: var(--success);
+            color: var(--white); border-radius: 50%;
+            display: flex; align-items: center;
+            justify-content: center; font-size: 12px;
+            margin-top: 2px;
+        }
+        .about-feature span {
+            font-size: 14px; font-weight: 500;
+            color: var(--dark);
+        }
+
+        /* ========== STATS ========== */
+        .stats {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--dark-light) 100%);
+            padding: 80px 0;
+        }
+        .stats-grid {
+            display: grid; grid-template-columns: repeat(4, 1fr);
+            gap: 40px; text-align: center;
+        }
+        .stat-item h3 {
+            font-size: 48px; font-weight: 800;
+            color: var(--white); margin-bottom: 8px;
+        }
+        .stat-item h3 span { color: var(--accent); }
+        .stat-item p {
+            font-size: 14px; color: rgba(255,255,255,0.6);
+            font-weight: 500;
+        }
+
+        /* ========== CERTIFICATES ========== */
+        .certificates { background: var(--white); }
+        .cert-grid {
+            display: grid; grid-template-columns: repeat(4, 1fr);
+            gap: 24px; margin-top: 48px;
+        }
+        .cert-card {
+            text-align: center; padding: 40px 24px;
+            border-radius: var(--radius-lg);
+            background: var(--gray-50);
+            transition: var(--transition);
+        }
+        .cert-card:hover {
+            background: var(--white);
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        .cert-icon {
+            width: 72px; height: 72px;
+            margin: 0 auto 16px;
+            background: var(--primary-light);
+            border-radius: 50%; display: flex;
+            align-items: center; justify-content: center;
+            color: var(--primary); font-size: 28px;
+        }
+        .cert-card h4 {
+            font-size: 15px; font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .cert-card p {
+            font-size: 13px; color: var(--gray-500);
+        }
+
+        /* ========== REFERENCES ========== */
+        .references { background: var(--gray-50); }
+        .ref-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 28px; margin-top: 48px;
+        }
+        .ref-card {
+            background: var(--white); padding: 36px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+        .ref-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-3px);
+        }
+        .ref-stars { color: var(--warning); font-size: 14px; margin-bottom: 16px; }
+        .ref-card p {
+            font-size: 15px; color: var(--gray-700);
+            line-height: 1.8; margin-bottom: 20px;
+            font-style: italic;
+        }
+        .ref-author {
+            display: flex; align-items: center; gap: 12px;
+        }
+        .ref-avatar {
+            width: 44px; height: 44px;
+            background: var(--primary-light);
+            border-radius: 50%; display: flex;
+            align-items: center; justify-content: center;
+            color: var(--primary); font-weight: 700;
+            font-size: 16px;
+        }
+        .ref-author-info h5 {
+            font-size: 14px; font-weight: 600;
+        }
+        .ref-author-info span {
+            font-size: 12px; color: var(--gray-500);
+        }
+
+        /* ========== BLOG ========== */
+        .blog { background: var(--white); }
+        .blog-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 28px; margin-top: 48px;
+        }
+        .blog-card {
+            border-radius: var(--radius-lg);
+            overflow: hidden; background: var(--white);
+            border: 1px solid rgba(0,0,0,0.06);
+            transition: var(--transition);
+        }
+        .blog-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        .blog-image {
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary-light), var(--accent-light));
+            display: flex; align-items: center;
+            justify-content: center;
+        }
+        .blog-image i { font-size: 48px; color: var(--primary); opacity: 0.3; }
+        .blog-content { padding: 28px; }
+        .blog-tag {
+            display: inline-block; padding: 4px 12px;
+            background: var(--primary-light);
+            color: var(--primary); border-radius: 50px;
+            font-size: 12px; font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .blog-content h4 {
+            font-size: 17px; font-weight: 700;
+            margin-bottom: 10px; line-height: 1.4;
+        }
+        .blog-content p {
+            font-size: 14px; color: var(--gray-500);
+            line-height: 1.7; margin-bottom: 16px;
+        }
+        .blog-meta {
+            display: flex; align-items: center; gap: 16px;
+            font-size: 12px; color: var(--gray-500);
+        }
+        .blog-meta span { display: flex; align-items: center; gap: 4px; }
+
+        /* ========== FAQ ========== */
+        .faq { background: var(--gray-50); }
+        .faq .container {
+            max-width: 800px;
+        }
+        .faq-list { margin-top: 48px; }
+        .faq-item {
+            background: var(--white);
+            border-radius: var(--radius);
+            margin-bottom: 12px;
+            border: 1px solid rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .faq-question {
+            width: 100%; padding: 22px 28px;
+            display: flex; justify-content: space-between;
+            align-items: center; cursor: pointer;
+            background: none; border: none;
+            font-size: 16px; font-weight: 600;
+            color: var(--dark); text-align: left;
+            font-family: inherit; transition: var(--transition);
+        }
+        .faq-question:hover { color: var(--primary); }
+        .faq-question i { transition: var(--transition); color: var(--primary); }
+        .faq-question.active i { transform: rotate(45deg); }
+        .faq-answer {
+            max-height: 0; overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .faq-answer-inner {
+            padding: 0 28px 22px;
+            font-size: 15px; color: var(--gray-500);
+            line-height: 1.8;
+        }
+
+        /* ========== QUOTE FORM ========== */
+        .quote {
+            background: linear-gradient(165deg, var(--primary-light) 0%, var(--white) 50%, var(--accent-light) 100%);
+        }
+        .quote .container {
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 80px; align-items: center;
+        }
+        .quote-form {
+            background: var(--white);
+            padding: 44px; border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+        }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label {
+            display: block; font-size: 13px;
+            font-weight: 600; color: var(--dark);
+            margin-bottom: 6px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%; padding: 12px 16px;
+            border: 2px solid var(--gray-100);
+            border-radius: 10px; font-size: 14px;
+            font-family: inherit; color: var(--dark);
+            transition: var(--transition);
+            background: var(--gray-50);
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: var(--white);
+            box-shadow: 0 0 0 4px rgba(0,102,204,0.1);
+        }
+        .form-group textarea { resize: vertical; min-height: 100px; }
+        .quote-info h4 {
+            font-size: 20px; font-weight: 700;
+            margin-bottom: 12px; margin-top: 28px;
+        }
+        .quote-info p {
+            font-size: 15px; color: var(--gray-500); line-height: 1.7;
+        }
+        .quote-contact-item {
+            display: flex; align-items: center; gap: 14px;
+            margin-bottom: 16px;
+        }
+        .quote-contact-item i {
+            width: 44px; height: 44px;
+            background: var(--primary-light);
+            border-radius: 12px; display: flex;
+            align-items: center; justify-content: center;
+            color: var(--primary); font-size: 16px;
+        }
+        .quote-contact-item div span {
+            font-size: 12px; color: var(--gray-500);
+            display: block;
+        }
+        .quote-contact-item div strong {
+            font-size: 15px; color: var(--dark);
+        }
+
+        /* ========== DEALER ========== */
+        .dealer {
+            background: var(--dark);
+            padding: 80px 0;
+        }
+        .dealer .container {
+            display: flex; align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap; gap: 40px;
+        }
+        .dealer-content h2 {
+            font-size: 32px; font-weight: 800;
+            color: var(--white); margin-bottom: 12px;
+        }
+        .dealer-content p {
+            font-size: 16px; color: rgba(255,255,255,0.6);
+            max-width: 480px;
+        }
+
+        /* ========== CONTACT ========== */
+        .contact { background: var(--white); }
+        .contact-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 28px; margin-top: 48px;
+        }
+        .contact-card {
+            text-align: center; padding: 40px 28px;
+            border-radius: var(--radius-lg);
+            background: var(--gray-50);
+            transition: var(--transition);
+        }
+        .contact-card:hover {
+            background: var(--white);
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-3px);
+        }
+        .contact-card-icon {
+            width: 64px; height: 64px;
+            background: var(--primary-light);
+            border-radius: 16px; display: flex;
+            align-items: center; justify-content: center;
+            color: var(--primary); font-size: 24px;
+            margin: 0 auto 16px;
+        }
+        .contact-card h4 {
+            font-size: 16px; font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .contact-card p {
+            font-size: 14px; color: var(--gray-500);
+            line-height: 1.7;
+        }
+        .contact-card a {
+            color: var(--primary); font-weight: 600;
+        }
+        .map-container {
+            margin-top: 48px; border-radius: var(--radius-lg);
+            overflow: hidden; height: 400px;
+            background: var(--gray-100);
+            display: flex; align-items: center;
+            justify-content: center;
+        }
+        .map-container iframe {
+            width: 100%; height: 100%; border: none;
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background: var(--dark); padding: 80px 0 0;
+            color: rgba(255,255,255,0.6);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px; padding-bottom: 48px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .footer-brand p {
+            font-size: 14px; line-height: 1.8;
+            margin: 16px 0 24px; max-width: 300px;
+        }
+        .footer-social {
+            display: flex; gap: 12px;
+        }
+        .footer-social a {
+            width: 40px; height: 40px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 10px; display: flex;
+            align-items: center; justify-content: center;
+            color: rgba(255,255,255,0.6);
+            font-size: 16px;
+        }
+        .footer-social a:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+        .footer h5 {
+            font-size: 15px; font-weight: 700;
+            color: var(--white); margin-bottom: 20px;
+        }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 12px; }
+        .footer-links a {
+            font-size: 14px;
+            color: rgba(255,255,255,0.5);
+        }
+        .footer-links a:hover { color: var(--white); }
+        .footer-bottom {
+            padding: 24px 0;
+            display: flex; justify-content: space-between;
+            align-items: center; flex-wrap: wrap; gap: 16px;
+            font-size: 13px;
+        }
+
+        /* ========== SCROLL TOP ========== */
+        .scroll-top {
+            position: fixed; bottom: 30px; right: 30px;
+            width: 48px; height: 48px;
+            background: var(--primary); color: var(--white);
+            border: none; border-radius: 14px;
+            font-size: 18px; cursor: pointer;
+            box-shadow: var(--shadow-lg);
+            opacity: 0; visibility: hidden;
+            transition: var(--transition); z-index: 99;
+        }
+        .scroll-top.active {
+            opacity: 1; visibility: visible;
+        }
+        .scroll-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        /* ========== WHATSAPP ========== */
+        .whatsapp-btn {
+            position: fixed; bottom: 30px; left: 30px;
+            width: 56px; height: 56px;
+            background: #25D366; color: white;
+            border-radius: 50%; display: flex;
+            align-items: center; justify-content: center;
+            font-size: 28px; box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+            z-index: 99; transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+        }
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+            50% { box-shadow: 0 4px 30px rgba(37,211,102,0.6); }
+        }
+
+        /* ========== PAGE SECTIONS (for single page nav) ========== */
+        .page-section { display: none; }
+        .page-section.active-page { display: block; }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 1024px) {
+            .features-grid { grid-template-columns: repeat(2, 1fr); }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+            .cert-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .nav-links, .nav-cta .btn { display: none; }
+            .mobile-toggle { display: block; }
+            .hero .container { grid-template-columns: 1fr; text-align: center; }
+            .hero p { max-width: 100%; }
+            .hero-buttons { justify-content: center; }
+            .hero-stats { justify-content: center; }
+            .hero-visual { display: none; }
+            .about .container { grid-template-columns: 1fr; gap: 40px; }
+            .about-features { grid-template-columns: 1fr; }
+            .quote .container { grid-template-columns: 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .ref-grid { grid-template-columns: 1fr; }
+            .blog-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .features-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: 1fr; }
+            .cert-grid { grid-template-columns: 1fr; }
+            .section { padding: 60px 0; }
+            .dealer .container { text-align: center; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <a href="#anasayfa" class="logo">
+            <img src="https://arpoldepo.com/images/logo.png" alt="Arpol Su Depoları">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#anasayfa" class="active">Ana Sayfa</a></li>
+            <li><a href="#hakkimizda">Hakkımızda</a></li>
+            <li class="dropdown">
+                <a href="#urunler">Ürünler <i class="fas fa-chevron-down" style="font-size:10px;margin-left:4px"></i></a>
+                <div class="dropdown-menu">
+                    <a href="#urunler">Dikey Su Depoları</a>
+                    <a href="#urunler">Yatay Su Depoları</a>
+                    <a href="#urunler">Güneş Enerjisi Tankları</a>
+                    <a href="#urunler">Tuz & Dozaj Tankları</a>
+                    <a href="#urunler">Tekne & Karavan Tankları</a>
+                </div>
+            </li>
+            <li><a href="#sertifikalar">Sertifikalar</a></li>
+            <li><a href="#referanslar">Referanslar</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#sss">SSS</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+        <div class="nav-cta">
+            <span class="nav-phone">
+                <i class="fas fa-phone"></i> 0232 458 6181
+            </span>
+            <a href="#teklif" class="btn btn-primary" style="padding:10px 24px;font-size:13px;">Teklif Al</a>
+        </div>
+        <button class="mobile-toggle" onclick="toggleMobile()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#anasayfa" onclick="closeMobile()">Ana Sayfa</a>
+    <a href="#hakkimizda" onclick="closeMobile()">Hakkımızda</a>
+    <a href="#urunler" onclick="closeMobile()">Ürünler</a>
+    <a href="#sertifikalar" onclick="closeMobile()">Sertifikalar</a>
+    <a href="#referanslar" onclick="closeMobile()">Referanslar</a>
+    <a href="#blog" onclick="closeMobile()">Blog</a>
+    <a href="#sss" onclick="closeMobile()">SSS</a>
+    <a href="#iletisim" onclick="closeMobile()">İletişim</a>
+    <a href="#teklif" onclick="closeMobile()" style="color:var(--primary);font-weight:700;">Teklif Al</a>
+    <div style="margin-top:20px;">
+        <a href="tel:02324586181" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <i class="fas fa-phone"></i> 0232 458 6181
+        </a>
+    </div>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="anasayfa">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-award"></i>
+                1989'dan Beri Güvenilir Üretim
+            </div>
+            <h1>Türkiye'nin Güvenilir <span>Su Deposu</span> Üreticisi</h1>
+            <p>Polietilen, paslanmaz çelik ve modüler su depolarında 35 yılı aşkın tecrübe. Gıdaya uygun, hijyenik ve dayanıklı çözümler.</p>
+            <div class="hero-buttons">
+                <a href="#urunler" class="btn btn-primary">
+                    Ürünleri İncele <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#teklif" class="btn btn-outline">
+                    Teklif Al
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <h3>35+</h3>
+                    <p>Yıllık Tecrübe</p>
+                </div>
+                <div class="hero-stat">
+                    <h3>50K+</h3>
+                    <p>Üretilen Depo</p>
+                </div>
+                <div class="hero-stat">
+                    <h3>81</h3>
+                    <p>İl'e Teslimat</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-image-box" style="background:none;">
+                <img src="https://arpoldepo.com/images/slider/depolama_tanklari_slider.jpg" alt="Arpol Su Depoları" style="width:100%;height:100%;object-fit:cover;border-radius:30px;">
+                <div class="hero-floating-card">
+                    <i class="fas fa-shield-halved"></i>
+                    <div>
+                        <span>%100 Hijyenik</span>
+                        <small>Gıdaya Uygun Üretim</small>
+                    </div>
+                </div>
+                <div class="hero-floating-card">
+                    <i class="fas fa-certificate"></i>
+                    <div>
+                        <span>TSE Belgeli</span>
+                        <small>Uluslararası Standart</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FEATURES ========== -->
+<section class="features section" id="ozellikler">
+    <div class="container">
+        <div style="text-align:center; max-width:600px; margin:0 auto;">
+            <span class="section-label">Neden Arpol?</span>
+            <h2 class="section-title">Kaliteli Su Depolama Çözümleri</h2>
+            <p class="section-desc" style="margin:0 auto;">Su depolama ihtiyaçlarınız için en üst düzey kalite ve güvenilirlik sunuyoruz.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-droplet"></i></div>
+                <h4>Gıdaya Uygun</h4>
+                <p>Tüm ürünlerimiz gıdaya uygun hammaddeden üretilir. Kanserojen madde içermez, su kalitesini korur.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-sun"></i></div>
+                <h4>UV Dayanıklı</h4>
+                <p>Özel UV stabilizatörlü hammadde sayesinde güneş ışınlarına karşı uzun ömürlü koruma sağlar.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+                <h4>Yosun Oluşmaz</h4>
+                <p>Özel formülasyonumuz sayesinde depo iç yüzeyinde yosun, küf ve mantar oluşumunu engeller.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                <h4>Kolay Taşıma</h4>
+                <p>Hafif yapısı sayesinde kolay taşınır ve montaj edilir. Türkiye geneline hızlı teslimat yapılır.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== PRODUCTS ========== -->
+<section class="products section" id="urunler">
+    <div class="container">
+        <div class="products-header">
+            <span class="section-label">Ürünlerimiz</span>
+            <h2 class="section-title">Su Depolama Çözümleri</h2>
+            <p class="section-desc">Kategoriye tıklayarak ürün çeşitlerini ve detaylarını inceleyin.</p>
+        </div>
+
+        <!-- Category Cards -->
+        <div class="category-grid">
+            <div class="category-card" onclick="toggleCategory('dikey')">
+                <div class="category-card-img">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/dikey_su_depolari.jpg" alt="Dikey Su Depoları">
+                    <div class="category-card-overlay">
+                        <h4>Polietilen Dikey Depolar</h4>
+                        <span>100 lt - 20.000 lt</span>
+                    </div>
+                </div>
+                <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="category-card" onclick="toggleCategory('yatay')">
+                <div class="category-card-img">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/yatay_su_depolari.jpg" alt="Yatay Su Depoları">
+                    <div class="category-card-overlay">
+                        <h4>Polietilen Yatay Depolar</h4>
+                        <span>100 lt - 3.000 lt</span>
+                    </div>
+                </div>
+                <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="category-card" onclick="toggleCategory('dozaj')">
+                <div class="category-card-img">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/dojaz_tanklari.jpg" alt="Dozaj Tankları">
+                    <div class="category-card-overlay">
+                        <h4>Polietilen Dozaj Tankları</h4>
+                        <span>100 lt - 450 lt</span>
+                    </div>
+                </div>
+                <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="category-card" onclick="toggleCategory('tuz')">
+                <div class="category-card-img">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/tuz_tanklari.jpg" alt="Tuz Tankları">
+                    <div class="category-card-overlay">
+                        <h4>Polietilen Tuz Tankları</h4>
+                        <span>100 lt - 2.000 lt</span>
+                    </div>
+                </div>
+                <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="category-card" onclick="toggleCategory('gunes')">
+                <div class="category-card-img">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/gunes_enerjisi_depolari.jpg" alt="Güneş Enerjisi Tankları">
+                    <div class="category-card-overlay">
+                        <h4>Güneş Enerjisi Tankları</h4>
+                        <span>300 lt - 500 lt</span>
+                    </div>
+                </div>
+                <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="category-card" onclick="toggleCategory('tekne')">
+                <div class="category-card-img">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/tekne_ve_karavan_tankari_depolari.jpg" alt="Tekne ve Karavan Tankları">
+                    <div class="category-card-overlay">
+                        <h4>Tekne & Karavan Tankları</h4>
+                        <span>Marin Ürünler</span>
+                    </div>
+                </div>
+                <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+            </div>
+        </div>
+
+        <!-- ===== CATEGORY DETAIL PANELS ===== -->
+
+        <!-- DIKEY DEPOLAR -->
+        <div class="category-detail" id="detail-dikey">
+            <div class="category-detail-inner">
+                <div class="category-detail-header">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/dikey_su_depolari.jpg" alt="">
+                    <div>
+                        <h3>Polietilen Dikey Depolar</h3>
+                        <p>100 lt'den 20.000 lt'ye kadar dikey depo üretimi</p>
+                    </div>
+                </div>
+                <div class="category-detail-content">
+                    <div class="category-desc">
+                        <p>Dikey depolar su, zeytinyağı, şalgam, meyve suyu, turşu, pekmez, sirke, süt, şarap, pamuk yağı, ayçiçek yağı, sıvı yağlar, glikoz gibi gıda ürünlerinin depolanmasında kullanılır.</p>
+                        <p style="margin-top:12px;">Ayrıca sülfürik asit, kostik, nitrik, tuz ruhu, deterjan, sıvı sabun gibi çeşitli asit ve kimyasal ürünlerin stoklanmasında da tercih edilmektedir.</p>
+                    </div>
+                    <ul class="category-features-list">
+                        <li><i class="fas fa-check"></i> Tat, koku değişikliği oluşmaz</li>
+                        <li><i class="fas fa-check"></i> Ekonomik ve uzun ömürlüdür</li>
+                        <li><i class="fas fa-check"></i> Gıdaya uygunluk sertifikalıdır</li>
+                        <li><i class="fas fa-check"></i> Güneş ışığından etkilenmez, UV katkılıdır</li>
+                        <li><i class="fas fa-check"></i> Hijyeniktir, kanserojen madde içermez</li>
+                        <li><i class="fas fa-check"></i> Kimyasallarla reaksiyona girmez</li>
+                        <li><i class="fas fa-check"></i> Tek parça olup birleştirme yoktur</li>
+                        <li><i class="fas fa-check"></i> Yosun tutmaz, mantar ve küf oluşmaz</li>
+                        <li><i class="fas fa-check"></i> Çürümez, çatlamaz, darbelere dayanıklıdır</li>
+                        <li><i class="fas fa-check"></i> Çift renk üretilebilir</li>
+                    </ul>
+                </div>
+                <h4 style="font-size:18px;font-weight:700;margin-bottom:16px;">Ürün Çeşitleri</h4>
+                <div class="product-items-grid">
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_100lt.webp" alt="100 Lt"><span>100 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_150lt.webp" alt="150 Lt"><span>150 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_200lt.webp" alt="200 Lt"><span>200 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_300lt.webp" alt="300 Lt"><span>300 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_500lt.webp" alt="500 Lt"><span>500 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_750lt.webp" alt="750 Lt"><span>750 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_1000lt.webp" alt="1.000 Lt"><span>1.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_1500lt.webp" alt="1.500 Lt"><span>1.500 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_2000lt.webp" alt="2.000 Lt"><span>2.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_3000lt.webp" alt="3.000 Lt"><span>3.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_5000lt.webp" alt="5.000 Lt"><span>5.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_10000lt.webp" alt="10.000 Lt"><span>10.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_15000lt.webp" alt="15.000 Lt"><span>15.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dikey_su_depolari/polietilen_dikey_su_depolari_20000lt.webp" alt="20.000 Lt"><span>20.000 Lt</span></div>
+                </div>
+                <div class="category-cta">
+                    <p><i class="fas fa-info-circle" style="color:var(--primary);margin-right:6px;"></i> Talep edilen büyüklükte polietilen, PVC, pirinç veya krom giriş çıkış takılır.</p>
+                    <a href="#teklif" class="btn btn-primary" style="padding:10px 28px;font-size:13px;">Teklif Al <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- YATAY DEPOLAR -->
+        <div class="category-detail" id="detail-yatay">
+            <div class="category-detail-inner">
+                <div class="category-detail-header">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/yatay_su_depolari.jpg" alt="">
+                    <div>
+                        <h3>Polietilen Yatay Depolar</h3>
+                        <p>100 lt'den 3.000 lt'ye kadar yatay depo üretimi</p>
+                    </div>
+                </div>
+                <div class="category-detail-content">
+                    <div class="category-desc">
+                        <p>Yatay depolar su, zeytinyağı, şalgam, meyve suyu, turşu, pekmez, sirke, süt, şarap, pamuk yağı, ayçiçek yağı, sıvı yağlar, glikoz gibi gıda ürünlerinin depolanmasında kullanılır.</p>
+                        <p style="margin-top:12px;">Araç üstü taşıma ve depolamaya uygun yapısıyla tarımsal sulama ve mobil su taşıma ihtiyaçlarını karşılar.</p>
+                    </div>
+                    <ul class="category-features-list">
+                        <li><i class="fas fa-check"></i> Tat, koku değişikliği oluşmaz</li>
+                        <li><i class="fas fa-check"></i> Ekonomik ve uzun ömürlüdür</li>
+                        <li><i class="fas fa-check"></i> Gıdaya uygunluk sertifikalıdır</li>
+                        <li><i class="fas fa-check"></i> Güneş ışığından etkilenmez, UV katkılıdır</li>
+                        <li><i class="fas fa-check"></i> Hijyeniktir, kanserojen madde içermez</li>
+                        <li><i class="fas fa-check"></i> Kimyasallarla reaksiyona girmez</li>
+                        <li><i class="fas fa-check"></i> Tek parça olup birleştirme yoktur</li>
+                        <li><i class="fas fa-check"></i> Yosun tutmaz, mantar ve küf oluşmaz</li>
+                        <li><i class="fas fa-check"></i> Darbelere karşı dayanıklıdır</li>
+                        <li><i class="fas fa-check"></i> Çift renk üretilebilir</li>
+                    </ul>
+                </div>
+                <h4 style="font-size:18px;font-weight:700;margin-bottom:16px;">Ürün Çeşitleri</h4>
+                <div class="product-items-grid">
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_100lt.webp" alt="100 Lt"><span>100 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_250lt.webp" alt="250 Lt"><span>250 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_300lt.webp" alt="300 Lt"><span>300 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_400lt.webp" alt="400 Lt"><span>400 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_500lt.webp" alt="500 Lt"><span>500 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_750lt.webp" alt="750 Lt"><span>750 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_1000lt.webp" alt="1.000 Lt"><span>1.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_1500lt.webp" alt="1.500 Lt"><span>1.500 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_2000lt.webp" alt="2.000 Lt"><span>2.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_yatay_su_depolari/polietilen_yatay_su_depolari_3000lt.webp" alt="3.000 Lt"><span>3.000 Lt</span></div>
+                </div>
+                <div class="category-cta">
+                    <p><i class="fas fa-info-circle" style="color:var(--primary);margin-right:6px;"></i> Talep edilen büyüklükte polietilen, PVC, pirinç veya krom giriş çıkış takılır.</p>
+                    <a href="#teklif" class="btn btn-primary" style="padding:10px 28px;font-size:13px;">Teklif Al <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- DOZAJ TANKLARI -->
+        <div class="category-detail" id="detail-dozaj">
+            <div class="category-detail-inner">
+                <div class="category-detail-header">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/dojaz_tanklari.jpg" alt="">
+                    <div>
+                        <h3>Polietilen Dozaj Tankları</h3>
+                        <p>Kapaklı ve açılabilir modelleriyle geniş sektör kullanımı</p>
+                    </div>
+                </div>
+                <div class="category-detail-content">
+                    <div class="category-desc">
+                        <p>Kapaklı ve ağzı açılacak şekilde tasarlanan modelleriyle, dozaj tankları geniş sektör kullanımı açısından önem taşımaktadır.</p>
+                        <p style="margin-top:12px;">Üretimindeki dayanıklılık esası ön sıraya alınarak imalatı gerçekleştirilmektedir. İçine konulan sıvıların güvenle depolanması ve taşınması için üretim sürecinde mukavemet gözden kaçırılmadan tasarım yapılmaktadır.</p>
+                    </div>
+                    <ul class="category-features-list">
+                        <li><i class="fas fa-check"></i> Yüksek mukavemet ve dayanıklılık</li>
+                        <li><i class="fas fa-check"></i> Kapaklı ve açılabilir modeller</li>
+                        <li><i class="fas fa-check"></i> Geniş sektör kullanımına uygun</li>
+                        <li><i class="fas fa-check"></i> Güvenli sıvı depolama ve taşıma</li>
+                        <li><i class="fas fa-check"></i> Müşteri geri dönüşlerine göre özel üretim</li>
+                        <li><i class="fas fa-check"></i> Kimyasal dayanıklılık</li>
+                    </ul>
+                </div>
+                <h4 style="font-size:18px;font-weight:700;margin-bottom:16px;">Ürün Çeşitleri</h4>
+                <div class="product-items-grid">
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dozaj_tanklari/polietilen_dozaj_tank_100lt.webp" alt="100 Lt"><span>100 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dozaj_tanklari/polietilen_dozaj_tank_150lt.webp" alt="150 Lt"><span>150 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dozaj_tanklari/polietilen_dozaj_tank_200lt.webp" alt="200 Lt"><span>200 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dozaj_tanklari/polietilen_dozaj_tank_300lt.webp" alt="300 Lt"><span>300 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_dozaj_tanklari/polietilen_dozaj_tank_450lt.webp" alt="450 Lt"><span>450 Lt</span></div>
+                </div>
+                <div class="category-cta">
+                    <p><i class="fas fa-info-circle" style="color:var(--primary);margin-right:6px;"></i> En yüksek verim ve dayanıklılık için özel tasarım üretim yapılmaktadır.</p>
+                    <a href="#teklif" class="btn btn-primary" style="padding:10px 28px;font-size:13px;">Teklif Al <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- TUZ TANKLARI -->
+        <div class="category-detail" id="detail-tuz">
+            <div class="category-detail-inner">
+                <div class="category-detail-header">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/tuz_tanklari.jpg" alt="">
+                    <div>
+                        <h3>Polietilen Tuz Tankları</h3>
+                        <p>Arıtma sanayisi için dayanıklı tuz ve salamura tankları</p>
+                    </div>
+                </div>
+                <div class="category-detail-content">
+                    <div class="category-desc">
+                        <p>Polietilen madde ile üretilmiş olan tuz tankları dayanıklı yapıya sahip olduğundan uzun ömürlü kullanım sağlar. Kimyasal ile tepkimeye girmeyen yapısıyla tuz tankı için en uygun seçenektir.</p>
+                        <p style="margin-top:12px;">100 litre ile 2.000 litre kapasitesi sunan tanklar ekonomik fiyatlarıyla öne çıkar. Kırılma, çatlama veya bozulma gibi sorunlar oluşmaz.</p>
+                    </div>
+                    <ul class="category-features-list">
+                        <li><i class="fas fa-check"></i> Arıtma sanayisinde yaygın kullanım</li>
+                        <li><i class="fas fa-check"></i> İçerideki ürünün yapısını bozmaz</li>
+                        <li><i class="fas fa-check"></i> Darbelere karşı esnek ve dayanıklı</li>
+                        <li><i class="fas fa-check"></i> Mantar ve küflenme oluşmaz</li>
+                        <li><i class="fas fa-check"></i> Çürüme yapmaz, uzun ömürlü</li>
+                        <li><i class="fas fa-check"></i> Kimyasallarla tepkimeye girmez</li>
+                    </ul>
+                </div>
+                <h4 style="font-size:18px;font-weight:700;margin-bottom:16px;">Ürün Çeşitleri</h4>
+                <div class="product-items-grid">
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_tuz_salamura_tanklari/polietilen_tuz_salamura_tanklari_100lt.webp" alt="100 Lt"><span>100 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_tuz_salamura_tanklari/polietilen_tuz_salamura_tanklari_200lt.webp" alt="200 Lt"><span>200 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_tuz_salamura_tanklari/polietilen_tuz_salamura_tanklari_300lt.webp" alt="300 Lt"><span>300 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_tuz_salamura_tanklari/polietilen_tuz_salamura_tanklari_500lt.webp" alt="500 Lt"><span>500 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_tuz_salamura_tanklari/polietilen_tuz_salamura_tanklari_750lt.webp" alt="750 Lt"><span>750 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_tuz_salamura_tanklari/polietilen_tuz_salamura_tanklari_1000lt.webp" alt="1.000 Lt"><span>1.000 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_tuz_salamura_tanklari/polietilen_tuz_salamura_tanklari_1500lt.webp" alt="1.500 Lt"><span>1.500 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_tuz_salamura_tanklari/polietilen_tuz_salamura_tanklari_2000lt.webp" alt="2.000 Lt"><span>2.000 Lt</span></div>
+                </div>
+                <div class="category-cta">
+                    <p><i class="fas fa-info-circle" style="color:var(--primary);margin-right:6px;"></i> Farklı boyutlarda üretim ile ihtiyaca uygun tercih imkanı.</p>
+                    <a href="#teklif" class="btn btn-primary" style="padding:10px 28px;font-size:13px;">Teklif Al <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- GÜNEŞ ENERJİSİ TANKLARI -->
+        <div class="category-detail" id="detail-gunes">
+            <div class="category-detail-inner">
+                <div class="category-detail-header">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/gunes_enerjisi_depolari.jpg" alt="">
+                    <div>
+                        <h3>Güneş Enerjisi Tankları</h3>
+                        <p>Yenilenebilir enerji sistemleri için polietilen tanklar</p>
+                    </div>
+                </div>
+                <div class="category-detail-content">
+                    <div class="category-desc">
+                        <p>Dünyada hızla artan enerji ihtiyacı ile beraber, yenilenebilir enerji kaynakları ön plana çıkmaktadır. Güneş tükenmeyen tek enerji kaynağı olması ve geniş ulaşılabilirlik imkanı sayesinde en çok tercih edilen yenilenebilir enerji kaynağıdır.</p>
+                        <p style="margin-top:12px;">Polietilen tanklar dış etkenlere karşı ciddi direnç gösteren ürünlerdir. Güneş enerjisi sistemleri için özel olarak tasarlanmıştır.</p>
+                    </div>
+                    <ul class="category-features-list">
+                        <li><i class="fas fa-check"></i> Dış etkenlere karşı yüksek direnç</li>
+                        <li><i class="fas fa-check"></i> UV stabilizatörlü üretim</li>
+                        <li><i class="fas fa-check"></i> Güneş enerjisi sistemleri ile uyumlu</li>
+                        <li><i class="fas fa-check"></i> Uzun ömürlü ve dayanıklı</li>
+                        <li><i class="fas fa-check"></i> Kolay montaj</li>
+                    </ul>
+                </div>
+                <h4 style="font-size:18px;font-weight:700;margin-bottom:16px;">Ürün Çeşitleri</h4>
+                <div class="product-items-grid">
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_gunes_enerjisi_depolari/polietilen_gunes_enerjisi_depolari_300lt.webp" alt="300 Lt"><span>300 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/galeri_revize/polietilen_gunes_enerjisi_depolari/polietilen_gunes_enerjisi_depolari_500lt.webp" alt="500 Lt"><span>500 Lt</span></div>
+                </div>
+                <div class="category-cta">
+                    <p><i class="fas fa-info-circle" style="color:var(--primary);margin-right:6px;"></i> Güneş enerjisi projenize uygun tank için bizimle iletişime geçin.</p>
+                    <a href="#teklif" class="btn btn-primary" style="padding:10px 28px;font-size:13px;">Teklif Al <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- TEKNE & KARAVAN & MARİN -->
+        <div class="category-detail" id="detail-tekne">
+            <div class="category-detail-inner">
+                <div class="category-detail-header">
+                    <img src="https://arpoldepo.com/images/urun_gorsel/tekne_ve_karavan_tankari_depolari.jpg" alt="">
+                    <div>
+                        <h3>Tekne, Karavan & Marin Ürünler</h3>
+                        <p>Denizcilik ve mobil yaşam için özel üretim tanklar</p>
+                    </div>
+                </div>
+                <div class="category-detail-content">
+                    <div class="category-desc">
+                        <p>Tekne, karavan ve marin sektörü için özel olarak tasarlanmış polietilen tanklar. Anaç tankları, balık hasat tankları, buz tankları, canlı balık tankları ve izolasyonlu tanklar gibi geniş ürün yelpazesiyle hizmet vermekteyiz.</p>
+                        <p style="margin-top:12px;">Tüm marin ürünlerimiz tuzlu su ve deniz koşullarına dayanıklı olarak üretilmektedir.</p>
+                    </div>
+                    <ul class="category-features-list">
+                        <li><i class="fas fa-check"></i> Deniz koşullarına dayanıklı</li>
+                        <li><i class="fas fa-check"></i> Tuzlu suya karşı dirençli</li>
+                        <li><i class="fas fa-check"></i> Hafif ve taşınabilir yapı</li>
+                        <li><i class="fas fa-check"></i> Özel tasarım seçenekleri</li>
+                        <li><i class="fas fa-check"></i> İzolasyonlu modeller mevcut</li>
+                    </ul>
+                </div>
+                <h4 style="font-size:18px;font-weight:700;margin-bottom:16px;">Marin Ürün Çeşitleri</h4>
+                <div class="product-items-grid">
+                    <div class="product-item"><img src="https://arpoldepo.com/images/marin_urunler/anac-tanki-2500.jpg" alt="Anaç Tankları"><span>Anaç Tankları</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/marin_urunler/balik-hasat-tanki-660.jpg" alt="Balık Hasat Tankları"><span>Balık Hasat Tankları</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/marin_urunler/buz-tanki.jpg" alt="Buz Tankları"><span>Buz Tankları</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/marin_urunler/canli_balik-tanki.jpg" alt="Canlı Balık Tankları"><span>Canlı Balık Tankları</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/marin_urunler/hasat-tanki-1100lt.jpg" alt="Hasat Tankları"><span>Hasat Tankları</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/marin_urunler/izalasyonlu-tank-80.jpg" alt="İzolasyonlu Tanklar"><span>İzolasyonlu Tank 80 Lt</span></div>
+                    <div class="product-item"><img src="https://arpoldepo.com/images/marin_urunler/izalasyon-tanki-170.jpg" alt="İzolasyonlu Tanklar"><span>İzolasyonlu Tank 170 Lt</span></div>
+                </div>
+                <div class="category-cta">
+                    <p><i class="fas fa-info-circle" style="color:var(--primary);margin-right:6px;"></i> Tekne, karavan ve marin projeniz için özel çözümler sunuyoruz.</p>
+                    <a href="#teklif" class="btn btn-primary" style="padding:10px 28px;font-size:13px;">Teklif Al <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="about section" id="hakkimizda">
+    <div class="container">
+        <div class="about-image">
+            <div class="about-image-main" style="background:none;overflow:hidden;">
+                <img src="https://arpoldepo.com/images/slider/depolama_tanklari_slider1.jpg" alt="Arpol Fabrika" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-lg);">
+            </div>
+            <div class="about-exp-badge">
+                <h3>35+</h3>
+                <p>Yıllık Tecrübe</p>
+            </div>
+        </div>
+        <div class="about-content">
+            <span class="section-label">Hakkımızda</span>
+            <h2 class="section-title">1989'dan Bugüne Arpol Su Depoları</h2>
+            <p class="section-desc">Arpol, 1989 yılında İzmir'de kurulmuş olup 2005 yılından itibaren polietilen su deposu üretimine başlamıştır. Modern üretim tesislerimizde, uluslararası kalite standartlarına uygun olarak üretim gerçekleştirmekteyiz.</p>
+            <p class="section-desc" style="margin-top:16px;">Polietilen dikey ve yatay su depolarının yanı sıra, AISI 304 paslanmaz çelik, galvaniz ve fırın boyalı modüler su depolarını da kendi tesislerimizde üretmekte ve montajını yapmaktayız.</p>
+            <div class="about-features">
+                <div class="about-feature">
+                    <i class="fas fa-check"></i>
+                    <span>TSE Belgeli Üretim</span>
+                </div>
+                <div class="about-feature">
+                    <i class="fas fa-check"></i>
+                    <span>Gıdaya Uygun Hammadde</span>
+                </div>
+                <div class="about-feature">
+                    <i class="fas fa-check"></i>
+                    <span>Kendi Üretim Tesisi</span>
+                </div>
+                <div class="about-feature">
+                    <i class="fas fa-check"></i>
+                    <span>Türkiye Geneli Teslimat</span>
+                </div>
+                <div class="about-feature">
+                    <i class="fas fa-check"></i>
+                    <span>Profesyonel Montaj Ekibi</span>
+                </div>
+                <div class="about-feature">
+                    <i class="fas fa-check"></i>
+                    <span>Satış Sonrası Destek</span>
+                </div>
+            </div>
+            <a href="#iletisim" class="btn btn-primary">
+                Bize Ulaşın <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ========== STATS ========== -->
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3><span>35</span>+</h3>
+                <p>Yıllık Sektör Tecrübesi</p>
+            </div>
+            <div class="stat-item">
+                <h3><span>50</span>K+</h3>
+                <p>Üretilen Su Deposu</p>
+            </div>
+            <div class="stat-item">
+                <h3><span>500</span>+</h3>
+                <p>Bayi ve İş Ortağı</p>
+            </div>
+            <div class="stat-item">
+                <h3><span>81</span></h3>
+                <p>İl'e Hizmet</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CERTIFICATES ========== -->
+<section class="certificates section" id="sertifikalar">
+    <div class="container">
+        <div style="text-align:center; max-width:600px; margin:0 auto;">
+            <span class="section-label">Kalite Belgeleri</span>
+            <h2 class="section-title">Sertifikalarımız</h2>
+            <p class="section-desc" style="margin:0 auto;">Ulusal ve uluslararası standartlara uygun üretim belgelerimiz.</p>
+        </div>
+        <div class="cert-grid">
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <h4>TSE Belgesi</h4>
+                <p>Türk Standartları Enstitüsü onaylı üretim</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-globe"></i></div>
+                <h4>ISO 9001:2015</h4>
+                <p>Kalite Yönetim Sistemi Sertifikası</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-leaf"></i></div>
+                <h4>ISO 14001</h4>
+                <p>Çevre Yönetim Sistemi Sertifikası</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-utensils"></i></div>
+                <h4>Gıda Uygunluk</h4>
+                <p>Gıdaya uygunluk test raporu</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== REFERENCES ========== -->
+<section class="references section" id="referanslar">
+    <div class="container">
+        <div style="text-align:center; max-width:600px; margin:0 auto;">
+            <span class="section-label">Müşteri Yorumları</span>
+            <h2 class="section-title">Referanslarımız</h2>
+            <p class="section-desc" style="margin:0 auto;">Binlerce memnun müşterimizden bazılarının görüşleri.</p>
+        </div>
+        <div class="ref-grid">
+            <div class="ref-card">
+                <div class="ref-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Fabrikamız için 10 tonluk modüler su deposu aldık. Montaj ekibi çok profesyonel, kaliteden son derece memnunuz."</p>
+                <div class="ref-author">
+                    <div class="ref-avatar">MK</div>
+                    <div class="ref-author-info">
+                        <h5>Mehmet K.</h5>
+                        <span>Fabrika Müdürü, İzmir</span>
+                    </div>
+                </div>
+            </div>
+            <div class="ref-card">
+                <div class="ref-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Apartmanımız için 5000 litrelik polietilen depo tercih ettik. 3 yıldır sorunsuz kullanıyoruz. Hijyen konusunda çok başarılı."</p>
+                <div class="ref-author">
+                    <div class="ref-avatar">AY</div>
+                    <div class="ref-author-info">
+                        <h5>Ayşe Y.</h5>
+                        <span>Site Yöneticisi, Ankara</span>
+                    </div>
+                </div>
+            </div>
+            <div class="ref-card">
+                <div class="ref-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Tarımsal sulama için yatay su deposu aldık. Araç üstünde kullanım çok pratik. Fiyat/performans oranı mükemmel."</p>
+                <div class="ref-author">
+                    <div class="ref-avatar">HÖ</div>
+                    <div class="ref-author-info">
+                        <h5>Hasan Ö.</h5>
+                        <span>Çiftçi, Manisa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== BLOG ========== -->
+<section class="blog section" id="blog">
+    <div class="container">
+        <div style="text-align:center; max-width:600px; margin:0 auto;">
+            <span class="section-label">Blog</span>
+            <h2 class="section-title">Güncel Yazılarımız</h2>
+            <p class="section-desc" style="margin:0 auto;">Su depolama hakkında faydalı bilgiler ve sektörel gelişmeler.</p>
+        </div>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <div class="blog-image">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-tag">Rehber</span>
+                    <h4>Su Deposu Seçerken Dikkat Edilmesi Gereken 7 Kriter</h4>
+                    <p>Doğru su deposu seçimi için kapasite, malzeme, garanti ve hijyen gibi kriterleri inceliyoruz.</p>
+                    <div class="blog-meta">
+                        <span><i class="fas fa-calendar"></i> 15 Mar 2026</span>
+                        <span><i class="fas fa-clock"></i> 5 dk okuma</span>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-image" style="background:linear-gradient(135deg, #D1FAE5, #A7F3D0);">
+                    <i class="fas fa-recycle"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-tag">Bilgilendirme</span>
+                    <h4>Polietilen Su Depoları Neden Tercih Ediliyor?</h4>
+                    <p>Polietilen su depolarının avantajları, dayanıklılığı ve hijyen özellikleri hakkında detaylı bilgi.</p>
+                    <div class="blog-meta">
+                        <span><i class="fas fa-calendar"></i> 8 Mar 2026</span>
+                        <span><i class="fas fa-clock"></i> 4 dk okuma</span>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-image" style="background:linear-gradient(135deg, #FEF3C7, #FDE68A);">
+                    <i class="fas fa-wrench"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-tag">Bakım</span>
+                    <h4>Su Deposu Temizliği Nasıl Yapılır?</h4>
+                    <p>Su deponuzu düzenli temizleyerek hijyeni korumak için adım adım rehber.</p>
+                    <div class="blog-meta">
+                        <span><i class="fas fa-calendar"></i> 1 Mar 2026</span>
+                        <span><i class="fas fa-clock"></i> 3 dk okuma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="faq section" id="sss">
+    <div class="container">
+        <div style="text-align:center;">
+            <span class="section-label">Sık Sorulan Sorular</span>
+            <h2 class="section-title">Merak Edilenler</h2>
+            <p class="section-desc" style="margin:0 auto;">En çok sorulan sorular ve cevapları.</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Polietilen su depoları gıdaya uygun mu?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Evet, tüm polietilen su depolarımız gıdaya uygun, birinci sınıf hammaddeden üretilmektedir. Kanserojen madde içermez ve içme suyu depolamaya uygundur. TSE ve uluslararası standartlara uygun olarak üretilmektedir.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Su depolarının garanti süresi ne kadar?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Polietilen su depolarımız üretim hatalarına karşı garanti kapsamındadır. Garanti süreleri ürün tipine göre değişmekle birlikte, doğru kullanım ve bakım koşullarında uzun yıllar sorunsuz hizmet vermektedir. Detaylı garanti bilgisi için bizimle iletişime geçebilirsiniz.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Hangi kapasite seçenekleri mevcut?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Polietilen depolarımız 100 litreden 20.000 litreye kadar geniş kapasite aralığında üretilmektedir. Modüler paslanmaz çelik depolarımız ise 1 tondan 1.000 tona kadar istenilen kapasitede projelendirilip üretilebilmektedir.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Teslimat süresi ne kadar?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Stok ürünlerimiz için sipariş onayından itibaren 1-3 iş günü içinde kargoya teslim edilmektedir. Özel üretim ve modüler depolar için proje kapsamına göre süre belirlenmektedir. Türkiye'nin her iline teslimat yapılmaktadır.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Su deposu montajı yapıyor musunuz?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Evet, özellikle modüler paslanmaz çelik ve galvaniz su depolarının montajını profesyonel ekibimizle yerinde gerçekleştirmekteyiz. Polietilen depolar için ise montaj kılavuzu ve teknik destek sağlanmaktadır.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Bayilik vermekte misiniz?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Evet, Türkiye genelinde bayi ağımızı genişletmekteyiz. Bayilik başvurusu için iletişim formumuzu doldurabilir veya doğrudan telefon ile bize ulaşabilirsiniz. Detaylı bilgi ve bayilik koşulları için sizi bilgilendirmekten memnuniyet duyarız.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== QUOTE FORM ========== -->
+<section class="quote section" id="teklif">
+    <div class="container">
+        <div class="quote-content">
+            <span class="section-label">Online Teklif</span>
+            <h2 class="section-title">Hızlı Teklif Alın</h2>
+            <p class="section-desc">Formu doldurun, size en kısa sürede uygun fiyat teklifi sunalım.</p>
+            <div class="quote-info">
+                <h4>Bize Ulaşın</h4>
+                <div class="quote-contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span>Telefon</span>
+                        <strong>0232 458 6181</strong>
+                    </div>
+                </div>
+                <div class="quote-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span>Adres</span>
+                        <strong>Kemalpaşa, Bornova / İzmir</strong>
+                    </div>
+                </div>
+                <div class="quote-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span>E-posta</span>
+                        <strong>info@arpoldepo.com</strong>
+                    </div>
+                </div>
+                <div class="quote-contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <span>Çalışma Saatleri</span>
+                        <strong>Pzt - Cmt: 08:00 - 18:00</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="quote-form">
+            <h3 style="font-size:22px;font-weight:700;margin-bottom:24px;">Teklif Formu</h3>
+            <form id="quoteForm" onsubmit="handleQuote(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Ad Soyad *</label>
+                        <input type="text" placeholder="Adınız Soyadınız" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon *</label>
+                        <input type="tel" placeholder="05XX XXX XX XX" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>E-posta</label>
+                        <input type="email" placeholder="ornek@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Şehir</label>
+                        <input type="text" placeholder="Şehriniz">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Ürün Tipi *</label>
+                    <select required>
+                        <option value="">Seçiniz...</option>
+                        <option>Polietilen Dikey Su Deposu</option>
+                        <option>Polietilen Yatay Su Deposu</option>
+                        <option>Güneş Enerjisi Tankı</option>
+                        <option>Polietilen Tuz Tankı</option>
+                        <option>Polietilen Dozaj Tankı</option>
+                        <option>Tekne ve Karavan Tankı</option>
+                        <option>Bariyer</option>
+                        <option>Seyyar Tuvalet</option>
+                        <option>Karavan</option>
+                        <option>Römork</option>
+                        <option>Diğer</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Kapasite (Litre)</label>
+                        <select>
+                            <option value="">Seçiniz...</option>
+                            <option>100 - 500 Lt</option>
+                            <option>500 - 1.000 Lt</option>
+                            <option>1.000 - 5.000 Lt</option>
+                            <option>5.000 - 10.000 Lt</option>
+                            <option>10.000 - 20.000 Lt</option>
+                            <option>20.000 Lt üzeri (Modüler)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Adet</label>
+                        <input type="number" placeholder="1" min="1" value="1">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Mesajınız</label>
+                    <textarea placeholder="Ek bilgi veya özel taleplerinizi yazabilirsiniz..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                    <i class="fas fa-paper-plane"></i> Teklif Gönder
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- ========== DEALER CTA ========== -->
+<section class="dealer" id="bayilik">
+    <div class="container">
+        <div class="dealer-content">
+            <h2>Bayilik Fırsatı</h2>
+            <p>Türkiye genelinde bayi ağımızı genişletiyoruz. Siz de Arpol ailesi olun, birlikte büyüyelim.</p>
+        </div>
+        <a href="#teklif" class="btn btn-white">
+            <i class="fas fa-handshake"></i> Bayilik Başvurusu
+        </a>
+    </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact section" id="iletisim">
+    <div class="container">
+        <div style="text-align:center; max-width:600px; margin:0 auto;">
+            <span class="section-label">İletişim</span>
+            <h2 class="section-title">Bize Ulaşın</h2>
+            <p class="section-desc" style="margin:0 auto;">Sorularınız veya talepleriniz için bize ulaşın.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+                <h4>Telefon</h4>
+                <p><a href="tel:02324586181">0232 458 6181</a></p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <h4>Adres</h4>
+                <p>Kemalpaşa Mah. 7405 Sok. No:16A<br>Bornova / İzmir</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                <h4>E-posta</h4>
+                <p><a href="mailto:info@arpoldepo.com">info@arpoldepo.com</a></p>
+            </div>
+        </div>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3125.5!2d27.22!3d38.47!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDI4JzEyLjAiTiAyN8KwMTMnMTIuMCJF!5e0!3m2!1str!2str!4v1234567890" allowfullscreen loading="lazy"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#anasayfa" class="logo" style="color:var(--white);">
+                    <img src="https://arpoldepo.com/images/logo.png" alt="Arpol Su Depoları" style="filter:brightness(0) invert(1);height:40px;">
+                </a>
+                <p>1989'dan beri su depolama sektöründe kalite ve güvenilirliğin adresi. Polietilen, paslanmaz çelik ve modüler su depoları üretimi.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5>Hızlı Erişim</h5>
+                <ul class="footer-links">
+                    <li><a href="#anasayfa">Ana Sayfa</a></li>
+                    <li><a href="#hakkimizda">Hakkımızda</a></li>
+                    <li><a href="#urunler">Ürünler</a></li>
+                    <li><a href="#sertifikalar">Sertifikalar</a></li>
+                    <li><a href="#referanslar">Referanslar</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Ürünler</h5>
+                <ul class="footer-links">
+                    <li><a href="#urunler">Dikey Su Depoları</a></li>
+                    <li><a href="#urunler">Yatay Su Depoları</a></li>
+                    <li><a href="#urunler">Güneş Enerjisi Tankları</a></li>
+                    <li><a href="#urunler">Tuz & Dozaj Tankları</a></li>
+                    <li><a href="#urunler">Tekne & Karavan Tankları</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>İletişim</h5>
+                <ul class="footer-links">
+                    <li><a href="tel:02324586181"><i class="fas fa-phone" style="margin-right:8px;font-size:12px;"></i> 0232 458 6181</a></li>
+                    <li><a href="mailto:info@arpoldepo.com"><i class="fas fa-envelope" style="margin-right:8px;font-size:12px;"></i> info@arpoldepo.com</a></li>
+                    <li><a href="#iletisim"><i class="fas fa-map-marker-alt" style="margin-right:8px;font-size:12px;"></i> Bornova / İzmir</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Arpol Su Depoları. Tüm hakları saklıdır.</span>
+            <span>
+                <a href="#" style="color:rgba(255,255,255,0.5);">Gizlilik Politikası</a> &middot;
+                <a href="#" style="color:rgba(255,255,255,0.5);">Kullanım Koşulları</a>
+            </span>
+        </div>
+    </div>
+</footer>
+
+<!-- Scroll to Top -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- WhatsApp -->
+<a href="https://api.whatsapp.com/send?phone=905549281076" target="_blank" class="whatsapp-btn">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+        const navbar = document.getElementById('navbar');
+        const scrollTop = document.getElementById('scrollTop');
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+        if (window.scrollY > 500) {
+            scrollTop.classList.add('active');
+        } else {
+            scrollTop.classList.remove('active');
+        }
+    });
+
+    // Active nav link
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 100;
+            if (scrollY >= sectionTop) {
+                current = section.getAttribute('id');
+            }
+        });
+        document.querySelectorAll('.nav-links a').forEach(a => {
+            a.classList.remove('active');
+            if (a.getAttribute('href') === '#' + current) {
+                a.classList.add('active');
+            }
+        });
+    });
+
+    // Mobile menu
+    function toggleMobile() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.toggle('active');
+    }
+    function closeMobile() {
+        document.getElementById('mobileMenu').classList.remove('active');
+    }
+
+    // Category toggle
+    function toggleCategory(cat) {
+        const detail = document.getElementById('detail-' + cat);
+        const cards = document.querySelectorAll('.category-card');
+        const allDetails = document.querySelectorAll('.category-detail');
+        const isOpen = detail.classList.contains('open');
+
+        // Close all
+        allDetails.forEach(d => d.classList.remove('open'));
+        cards.forEach(c => c.classList.remove('active'));
+
+        // Open clicked if was closed
+        if (!isOpen) {
+            detail.classList.add('open');
+            // Find and activate the clicked card
+            const cardIndex = ['dikey','yatay','dozaj','tuz','gunes','tekne'].indexOf(cat);
+            if (cards[cardIndex]) cards[cardIndex].classList.add('active');
+            // Smooth scroll to detail
+            setTimeout(() => {
+                detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }, 100);
+        }
+    }
+
+    // FAQ toggle
+    function toggleFaq(btn) {
+        const answer = btn.nextElementSibling;
+        const isActive = btn.classList.contains('active');
+
+        // Close all
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.classList.remove('active');
+            q.nextElementSibling.style.maxHeight = null;
+        });
+
+        if (!isActive) {
+            btn.classList.add('active');
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+    }
+
+    // Quote form
+    function handleQuote(e) {
+        e.preventDefault();
+        const form = e.target;
+        const btn = form.querySelector('button[type="submit"]');
+        btn.innerHTML = '<i class="fas fa-check"></i> Talebiniz Alındı!';
+        btn.style.background = '#10B981';
+        setTimeout(() => {
+            btn.innerHTML = '<i class="fas fa-paper-plane"></i> Teklif Gönder';
+            btn.style.background = '';
+            form.reset();
+        }, 3000);
+    }
+
+    // Smooth reveal on scroll
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.feature-card, .category-card, .cert-card, .ref-card, .blog-card, .contact-card, .faq-item').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'all 0.6s ease';
+        observer.observe(el);
+    });
+</script>
+
+</body>
+</html>
